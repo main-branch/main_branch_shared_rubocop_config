@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.4](https://github.com/main-branch/main_branch_shared_rubocop_config/compare/v0.1.3...v0.1.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* Expect LF line endings on every platform ([8e9fd0c](https://github.com/main-branch/main_branch_shared_rubocop_config/commit/8e9fd0cb8f8c393f7e86c18b01e4a0625d17300c))
+
 ## [0.1.3](https://github.com/main-branch/main_branch_shared_rubocop_config/compare/v0.1.2...v0.1.3) (2025-04-17)
 
 
