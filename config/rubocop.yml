@@ -15,6 +15,13 @@ AllCops:
 Gemspec/DevelopmentDependencies:
   EnforcedStyle: gemspec
 
+# Expect LF line endings on every platform. The default style, `native`, expects
+# CRLF on Windows, so it reports every file in a Windows checkout that has LF
+# line endings. A project should also have a .gitattributes file containing
+# `* text=auto eol=lf` so that Git checks files out with LF on Windows.
+Layout/EndOfLine:
+  EnforcedStyle: lf
+
 Layout/LineLength:
   Max: 120
 
