@@ -3,5 +3,5 @@
 # Toplevel namespace for this gem
 module MainBranchSharedRubocopConfig
   # Version of this gem
-  VERSION = '0.1.3'
+  VERSION = '0.1.4'
 end
